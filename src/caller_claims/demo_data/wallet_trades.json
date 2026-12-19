@@ -1,0 +1,5 @@
+[
+  {"ts":1,"asset":"AAA","side":"buy","amount":2,"price":100},
+  {"ts":2,"asset":"AAA","side":"buy","amount":1,"price":120},
+  {"ts":3,"asset":"AAA","side":"sell","amount":2.5,"price":130}
+]

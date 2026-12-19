@@ -1,0 +1,8 @@
+[
+  {"claim_id":"a1","caller":"caller-a","asset":"AAA","direction":"long","called_at":0,"entry_price":100,"claimed_return_pct":10},
+  {"claim_id":"a2","caller":"caller-a","asset":"AAA","direction":"short","called_at":0,"entry_price":100,"claimed_return_pct":-10},
+  {"claim_id":"a3","caller":"caller-a","asset":"BBB","direction":"long","called_at":0,"entry_price":50,"claimed_return_pct":20},
+  {"claim_id":"b1","caller":"caller-b","asset":"AAA","direction":"long","called_at":0,"entry_price":100,"claimed_return_pct":10},
+  {"claim_id":"b2","caller":"caller-b","asset":"BBB","direction":"short","called_at":0,"entry_price":50},
+  {"claim_id":"b3","caller":"caller-b","asset":"CCC","direction":"long","called_at":0,"entry_price":120,"claimed_return_pct":0}
+]
